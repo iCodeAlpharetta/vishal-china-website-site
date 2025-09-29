@@ -1,0 +1,33 @@
+body {
+    color: #d9ff00;
+    background-image: url(https://www.hdwallpapers.in/download/dragon_in_purple_background_4k_5k_hd_dragon-3840x2160.jpg);
+    background-size: auto;
+    background-position: initial;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.picture1{
+    display: flex;
+    flex-direction: row;
+    width: 250px;
+    height: 250px;
+
+}
+
+.picture1 *{
+    background-color: rgba(16, 36, 25, 0.432);
+    margin: 10px;
+    padding: 10px;
+}
+
+.picture1 {
+    position: absolute;
+    bottom: 0px;
+    left: 670px;
+}
+td {
+    padding: 5px;
+
+
+
+}

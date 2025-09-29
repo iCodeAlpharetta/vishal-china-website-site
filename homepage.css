@@ -1,0 +1,81 @@
+@font-face {
+        font-family:"chiense";
+        src: url("../vishal/Spell\ of\ Asia.ttf");
+    }
+
+body{
+    background-color: rgba(148, 143, 143, 0.507) ;
+    font-family:"chiense";
+
+
+
+}
+.mainpicture{
+    display: flex;
+    flex-direction: column-reverse;
+    width: 900px;
+    height: 600px;
+
+}
+
+.mainpicture *{
+    background-color: rgba(16, 36, 25, 0.432);
+    margin: 10px;
+    padding: 10px;
+}
+
+.mainpicture {
+    position: absolute;
+    bottom: 0px;
+    left: 500px;
+}
+td {
+    padding: 5px;
+
+
+
+}
+.title{
+    display: flex;
+    flex-direction: column-reverse;
+    font-size: 70px;
+
+}
+
+.title *{
+    margin: 10px;
+}
+
+.title {
+    position: absolute;
+    bottom: 800px;
+    left: 670px;
+}
+td {
+    padding: 5px;
+
+
+
+}
+.paragraph{
+    display: flex;
+    flex-direction: column-reverse;
+    font-size: 24px;
+
+}
+
+.paragraph *{
+    margin: 10px;
+}
+
+.paragraph {
+    position: absolute;
+    bottom: 640px;
+    left: 0px;
+}
+td {
+    padding: 1px;
+
+
+
+}

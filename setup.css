@@ -1,0 +1,59 @@
+body{
+    background-color: rgb(184, 174, 174);
+
+
+
+}
+a {
+    text-decoration: none;
+    padding: 10pt;
+    padding-left: 50px;
+    padding-right: 50px;
+    border-radius: 15px;
+    border: 10px solid green;
+    color: green;
+    font-weight: bold;
+    font-size: 3rem;
+}
+a:hover{
+    border: 10px solid rgb(14, 209, 14);
+    color: rgb(14, 209, 14);
+
+}
+
+/** TOP SECTION **/
+.TOP{
+    display:grid; 
+    grid-template-areas: "top-col1 top-col3 top-col2";
+    grid-template-columns: 2fr,2fr,2fr;
+    gap: 5px;
+
+}
+.TOP div {
+    background-color: rgb(141, 117, 117);
+    padding: 15px;
+}
+/******************/
+/** MID SECTION **/
+.MID{
+    display:grid; 
+    grid-template-areas: "mid-head mid-head"
+                         "mid-col1 mid-col2";
+    grid-template-columns: 2fr,2fr;
+    gap: 5px;
+}
+.mid-head {
+    grid-area: mid-head;
+}
+.MID div {
+    background-color: rgb(247, 233, 157);
+    padding: 15px;
+}
+/********************/
+
+.BTM{
+    display:grid; 
+
+
+
+}
